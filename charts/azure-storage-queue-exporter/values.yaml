@@ -82,6 +82,7 @@ serviceMonitor:
   labelLimit:
   labelNameLengthLimit:
   labelValueLengthLimit:
+  metricRelabelings:
   podTargetLabels:
   sampleLimit:
   targetLabels:

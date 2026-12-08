@@ -16,6 +16,9 @@ spec:
     - port: http
       path: /metrics
       interval: {{ .Values.config.collectionInterval }}
+      {{- with .Values.serviceMonitor.metricRelabelings }}
+      metricRelabelings: {{- toYaml . | nindent 8 }}
+      {{- end }}
   {{- with .Values.serviceMonitor.jobLabel }}
   jobLabel: {{ . }}
   {{- end }}

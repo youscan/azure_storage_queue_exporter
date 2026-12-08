@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-08
+
+### Added
+
+- Helm chart: `serviceMonitor.metricRelabelings` for the ServiceMonitor endpoint, e.g. to drop the `pod`/`instance` labels so queue series survive pod replacement
+
+### Changed
+
+- Built with Go 1.27.4 (was 1.26.1)
+- Bumped `azidentity` to 1.15.0 (`azcore` 1.23.3, MSAL 1.10.1)
+- Bumped `prometheus/client_golang` to 1.25.0 and `client_model` to 0.6.3
+- Bumped `golang.org/x/crypto` to 0.58.0, `golang.org/x/net` to 0.60.0 and other indirect dependencies
+- Helm chart: `appVersion` 1.5.1
+
 ## [1.5.0] - 2026-03-25
 
 ### Added
@@ -91,7 +105,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release
 
-[unreleased]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.5.0...HEAD
+[unreleased]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.5.1...HEAD
+[1.5.1]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.2.5...v1.5.0
 [1.2.5]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.2.4...v1.2.5
 [1.2.4]: https://github.com/youscan/azure_storage_queue_exporter/compare/v1.2.3...v1.2.4
