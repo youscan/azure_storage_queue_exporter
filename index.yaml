@@ -2,6 +2,27 @@ apiVersion: v1
 entries:
   azure-storage-queue-exporter:
   - apiVersion: v2
+    appVersion: 1.5.1
+    created: "2026-12-08T10:51:17.379432137Z"
+    description: Prometheus Exporter for Azure Storage Queues
+    digest: 445521a9df97acaed1dccd6cb539886a81cd9a405c7f680711992438350e68c1
+    home: https://github.com/youscan/azure_storage_queue_exporter
+    keywords:
+    - prometheus-exporter
+    - azure-storage-queue
+    maintainers:
+    - name: Dmytro Kovalenko
+      url: https://github.com/zerodayyy
+    - name: Igor Tamashchuk
+      url: https://github.com/legigor
+    name: azure-storage-queue-exporter
+    sources:
+    - https://github.com/youscan/azure_storage_queue_exporter
+    type: application
+    urls:
+    - https://github.com/youscan/azure_storage_queue_exporter/releases/download/azure-storage-queue-exporter-1.5.1/azure-storage-queue-exporter-1.5.1.tgz
+    version: 1.5.1
+  - apiVersion: v2
     appVersion: 1.5.0
     created: "2026-03-25T14:03:45.476066066Z"
     description: Prometheus Exporter for Azure Storage Queues
@@ -251,4 +272,4 @@ entries:
     urls:
     - https://github.com/youscan/azure_storage_queue_exporter/releases/download/azure-storage-queue-exporter-1.0.0/azure-storage-queue-exporter-1.0.0.tgz
     version: 1.0.0
-generated: "2026-03-25T14:03:45.476186171Z"
+generated: "2026-12-08T10:51:17.379504656Z"
